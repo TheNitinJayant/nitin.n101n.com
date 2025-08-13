@@ -1,0 +1,13 @@
+{
+    "feedData": [
+        {
+            "id": 1,
+            "title": "First Post",
+            "content": "This is the content of the first post.",
+            "thumbnail": "https://example.com/thumbnail1.jpg",
+            "link": "https://example.com/post1",
+            "author": "Nitin Jayant",
+            "date": "2023-10-01"
+        }
+    ]
+}

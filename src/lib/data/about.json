@@ -1,0 +1,46 @@
+{
+    "aboutHeadline": {
+        "text": "Hi, this is Nitin, a software engineer, musician, technology enthusiast from India."
+    },
+    "aboutData": [
+        {
+            "id": "worksData",
+            "label": "Work Experience",
+            "data": [
+                {
+                    "id": 1,
+                    "date": "",
+                    "title": "Infosys Limited",
+                    "content": "Working as a Specialist Programmer at Infosys Limited, focusing on software development and engineering.",
+                    "thumbnail": "",
+                    "link": "https://www.infosys.com/",
+                    "tags": ["work"]
+                },
+                {
+                    "id": 2,
+                    "date": "",
+                    "title": "Avizva Solutions",
+                    "content": "Worked as a Associate Trainee, focusing on software development and engineering.",
+                    "thumbnail": "",
+                    "link": "https://www.avizva.com/",
+                    "tags": ["work"]
+                }
+            ]
+        },
+        {
+            "id": "art",
+            "label": "Music",
+            "data": [
+                {
+                    "id": 1,
+                    "date": "",
+                    "title": "Music Information",
+                    "content": "You can reach me through the following channels:",
+                    "thumbnail": "https://n101n.com/images/contact-thumbnail.jpg",
+                    "link": "https://n101n.com/contact",
+                    "tags": ["music"]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "contactData": [
+        {
+            "id": "website",
+            "name": "Website",
+            "link": "https://n101n.com",
+            "icon": "fa-solid fa-globe",
+            "color": "#4a90e2",
+            "index": 0,
+            "isVisible": true
+        },
+        {
+            "id": "email",
+            "name": "Email",
+            "link": "mailto:nitin@carborobo.com",
+            "icon": "fa-solid fa-envelope",
+            "color": "#d14836",
+            "index": 1,
+            "isVisible": true
+        },
+        {
+            "id": "linkedin",
+            "name": "LinkedIn",
+            "link": "https://www.linkedin.com/in/thenitinjayant/",
+            "icon": "fa-brands fa-linkedin",
+            "color": "#0077b5",
+            "index": 2,
+            "isVisible": true
+        },
+        {
+            "id": "github",
+            "name": "GitHub",
+            "link": "https://github.com/TheNitinJayant",
+            "icon": "fa-brands fa-github",
+            "color": "#333",
+            "index": 3,
+            "isVisible": true
+        },
+        {
+            "id": "x",
+            "name": "X",
+            "link": "https://twitter.com/TheNitinJayant",
+            "icon": "fa-brands fa-x-twitter",
+            "color": "#1da1f2",
+            "index": 4,
+            "isVisible": true
+        },
+        {
+            "id": "instagram",
+            "name": "Instagram",
+            "link": "https://www.instagram.com/thenitinjayant/",
+            "icon": "fa-brands fa-instagram",
+            "color": "#e1306c",
+            "index": 5,
+            "isVisible": true
+        },
+        {
+            "id": "youtube",
+            "name": "YouTube",
+            "link": "https://www.youtube.com/@TheNitinJayant",
+            "icon": "fa-brands fa-youtube",
+            "color": "#ff0000",
+            "index": 6,
+            "isVisible": true
+        }
+    ]
+}
